@@ -1,0 +1,77 @@
+.Box-1 {
+    display: flex;
+}
+#Red1 {
+    margin: 5px;
+    background-color: red;
+    height: 30px;
+    width: 50px;
+}
+#Red2 {
+    margin: 5px;
+    background-color: red;
+    color: red;
+    width: 190px;
+}
+#Red3 {
+    margin: 5px;
+    background-color:red;
+    color: red;
+}
+#Red4 {
+    margin: 5px;
+    background-color:red;
+    color: red;
+    width: 25px;
+}
+.Box-2 {
+    display: flex;
+}
+#box-2 {
+    margin: 5px;
+    background-color: rgb(24, 33, 195);
+    width: 50px;
+    height: 180px;
+}
+#box-3 {
+    margin: 5px;
+    background-color: yellow;
+    width: 190px;
+}
+#box-4 {
+    margin: 5px;
+    background-color: orange;
+    width: 45px;
+}
+#box-5 {
+    margin: 5px;
+    background-color: aqua;
+    width: 27px;
+}
+.Box-6 {
+    display: flex;
+}
+#box-6 {
+    margin: 5px;
+    background-color: rgb(65, 181, 65);
+    width: 50px;
+    height: 80px;
+}
+#Caixa5 {
+    margin: 5px;
+    background-color: black;
+    width: 190px;
+}
+#Caixa6 {
+    margin: 5px;
+    background-color: black;
+    width: 48px;
+}
+#Caixa7 {
+    margin: 5px;
+    background-color: black;
+    width: 30px;
+}
+.ContainerPrincipal {
+    border: solid;
+}
